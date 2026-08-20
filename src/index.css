@@ -1,3 +1,24 @@
 html, body {
     margin: 0;
+    font-family: 'Inter';
+}
+
+
+header{
+    background-color: #F55A5A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 55px;
+    gap: 7px;
+}
+
+.site-title {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14.46px;
+    line-height: 100%;
+    letter-spacing: -7.5%;
+    color: white;
+
 }
