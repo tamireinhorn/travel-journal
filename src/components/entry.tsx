@@ -3,7 +3,7 @@ import { FaMapMarkerAlt } from "react-icons/fa";
 export default function Entry() {
 
     return (
-        <div className="entry">
+        <article className="entry">
             <img className="location-image" src="src/assets/fuji.png" alt="" />
             <div className="location-column">
                 <div className="location-heading">
@@ -15,7 +15,7 @@ export default function Entry() {
                 <h2 className="location-date">12 Jan, 2023 - 24 Jan, 2023</h2>
                 <p className="location-description"> Mount Fuji is the tallest mountain in Japan, standing at 3,776 meters (12,380 feet). Mount Fuji is the single most popular tourist site in Japan, for both Japanese and foreign tourists.</p>
             </div>
-        </div>
+        </article>
 
     );
 
