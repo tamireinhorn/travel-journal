@@ -7,6 +7,7 @@ export default function App() {
     console.log(data)
     const entryElements = data.map((entryObject : any) => {
     return <Entry
+                key={entryObject.id}
                 countryTitle={entryObject.country}
                 locationTitle={entryObject.title}
                 image={entryObject.img}
